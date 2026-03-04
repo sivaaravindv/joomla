@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="module" client="site" method="upgrade">
+    <name>MOD_HELLO_NAME</name>
+    <version>1.0.4</version>
+    <author>me</author>
+    <creationDate>today</creationDate>
+    <description>MOD_HELLO_DESCRIPTION</description>
+    <namespace path="src">My\Module\Hello</namespace>
+    <files>
+        <folder module="mod_hello">services</folder>
+        <folder>src</folder>
+        <folder>tmpl</folder>
+        <folder>language</folder>
+    </files>
+</extension>
